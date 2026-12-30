@@ -1,14 +1,8 @@
 {
   "login": {
-    "title": "Authorization Management Platform",
-    "subtitle": "Sign in to your account",
     "usernameLabel": "Username",
     "passwordLabel": "Password",
-    "usernamePlaceholder": "Please enter Username",
-    "passwordPlaceholder": "Enter password",
     "remember": "Remember username",
-    "forgotPassword": "Forgot password?",
-    "forgotPasswordAlert": "Password recovery feature is not implemented yet",
     "submit": "Log in",
     "success": "Login successful",
     "error": {
@@ -20,27 +14,7 @@
       "passwordRequired": "Please enter password",
       "passwordMinLength": "Password must be at least 6 characters"
     },
-    "heroTitleLine1": "Secure License",
-    "heroTitleLine2": "Management",
-    "heroSubtitle": "Manage software licenses with an open and practical community edition.",
-    "stats": {
-      "totalAuthCodes": "Total Auth Codes",
-      "totalAuthCodesSubLabel": "2.4K new this month",
-      "activeLicenses": "Active Licenses",
-      "activeLicensesSubLabel": "+12% vs. last month",
-      "systemUptime": "System Uptime",
-      "systemUptimeSubLabel": "24/7 Online",
-      "uptime": "Uptime",
-      "support": "Support"
-    },
-    "welcomeTitle": "Log in",
-    "welcomeSubtitle": "Sign in to your account to continue",
-    "brandNote": "Open and reliable software licensing essentials.",
-    "flow": {
-      "issue": "ISSUE",
-      "verify": "VERIFY",
-      "activate": "ACTIVATE"
-    }
+    "welcomeTitle": "Log in"
   },
   "sidebar": {
     "expand": "Expand Sidebar",
