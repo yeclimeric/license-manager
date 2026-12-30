@@ -1,14 +1,8 @@
 {
   "login": {
-    "title": "権限管理プラットフォーム",
-    "subtitle": "アカウントにログイン",
     "usernameLabel": "ユーザー名",
     "passwordLabel": "パスワード",
-    "usernamePlaceholder": "ユーザー名を入力してください",
-    "passwordPlaceholder": "パスワードを入力してください",
     "remember": "ユーザー名を記憶する",
-    "forgotPassword": "パスワードをお忘れですか？",
-    "forgotPasswordAlert": "パスワード回復機能はまだ実装されていません",
     "submit": "ログイン",
     "success": "ログインしました",
     "error": {
@@ -20,27 +14,7 @@
       "passwordRequired": "パスワードを入力してください",
       "passwordMinLength": "パスワードは6文字以上である必要があります"
     },
-    "heroTitleLine1": "セキュアな",
-    "heroTitleLine2": "ライセンス管理",
-    "heroSubtitle": "オープンで実用的なコミュニティ版で、ソフトウェアライセンスを管理します。",
-    "stats": {
-      "totalAuthCodes": "認可コード総数",
-      "totalAuthCodesSubLabel": "今月 2.4K 件追加",
-      "activeLicenses": "アクティブライセンス",
-      "activeLicensesSubLabel": "先月比 +12%",
-      "systemUptime": "システム稼働率",
-      "systemUptimeSubLabel": "24/7 オンライン",
-      "uptime": "稼働率",
-      "support": "サポート"
-    },
-    "welcomeTitle": "ログイン",
-    "welcomeSubtitle": "アカウントにサインインして続けてください",
-    "brandNote": "オープンで信頼できるソフトウェアライセンス基盤。",
-    "flow": {
-      "issue": "発行",
-      "verify": "検証",
-      "activate": "有効化"
-    }
+    "welcomeTitle": "ログイン"
   },
   "sidebar": {
     "expand": "サイドバーを展開",
@@ -1456,6 +1430,10 @@
       "logo": "サイトロゴ",
       "favicon": "ファビコン",
       "copyright": "著作権を表示",
+      "icpNumber": "ICP備案番号",
+      "icpUrl": "ICP備案リンク",
+      "publicSecurityNumber": "公安備案番号",
+      "publicSecurityUrl": "公安備案リンク",
       "showPwdLogin": "パスワードログインを表示",
       "sessionTimeout": "セッション有効時間（時間）",
       "maxAttempts": "最大ログイン試行回数",
